@@ -18,3 +18,7 @@ dist/
 # Wrangler
 .wrangler/
 wrangler.toml
+# cloudflare
+.open-next
+.wrangler
+.dev.vars*
